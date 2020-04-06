@@ -1,0 +1,18 @@
+Team and Title Details
+Jonathan Lim Hao 
+Firuz Zaripov
+Annabel Kennedy
+
+Content Parts:
+Jonathan Lim Hao
+- Team and Title Details
+- Overview of the gameplay
+- Gameplay 
+
+Firuz Zaripov
+- User Interface
+- Assets
+
+Annabel Kennedy
+- Game Screens and flow
+- Assets

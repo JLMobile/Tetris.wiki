@@ -1,0 +1,18 @@
+Project Title: Tetris Battle
+Contributors: Jonathan Lim Hao
+              Firuz Zaripov
+              Annabe Kennedy
+
+Content Parts in-charge by each contributors:
+Jonathan Lim Hao
+- Team and Title Details
+- Overview of the Gameplay
+- Gameplay 
+
+Firuz Zaripov
+- User Interface
+- Assets
+
+Annabel Kennedy
+- Game Screens and flow
+- Assets

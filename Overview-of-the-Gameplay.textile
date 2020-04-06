@@ -1,1 +1,9 @@
-Hi
+*Tetris* is a tile-matching puzzle video game originally design and programmed by Soviet RUssian software engineer Alexey Pajitnov. he game is a popular use of tetrominoes, the four-element case of polyominoes, which have been used in popular puzzles since at least 1907.
+  
+       While *Tetris Battle* is a version of Tetris where there are 2 players compete each other at the same time. The player with more lines cleared within a specific time wins the game. 
+
+       Our target platform....
+
+       The visual style of *Tetris Battle* is presented in a 2D display. As for the colour scheme we are using eyes-catching colours to enhance the gaming experience.
+
+        The audio style of *Tetris Battle* is in different tones once the players made a movement. Background music will be added to enhance the gaming experience but the players get to disable it in the option menu.

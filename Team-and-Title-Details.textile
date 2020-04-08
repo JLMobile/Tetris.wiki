@@ -1,4 +1,4 @@
-Project Title: Tetris Battle
+Project Title: Tetris
 Contributors: Jonathan Lim Hao
               Firuz Zaripov
               Annabe Kennedy

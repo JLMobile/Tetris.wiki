@@ -7,7 +7,7 @@ A finite state machine showing the general flow of how the game is navigated and
 ## **•Splash Screen**
 ![](https://i.imgur.com/3sj8xA1.jpg)
 
-## **•Main Menu & High Scores Menu**
+## **•Main Menu & High Score Menu**
 ![](https://i.imgur.com/poBoZYD.jpg)
 
 ## **•Gameplay**

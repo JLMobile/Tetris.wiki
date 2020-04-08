@@ -25,6 +25,7 @@ A finite state machine showing the general flow of how the program is navigated 
 
 
 
+
 •	Splash Screens
 When the program initially boots up the user is brought to a series of splash screens. These splash screens are used to inform the player of the metadata about the game. The splash screen also informs the user of any health hazards or dangers about playing the game.
 The splash screens for the displays may or may not be a single screen. An appropriate number of plash screens will be used to display all information. An appropriate number is the number needed to create a pleasing visual effect while conveying the information. The user may not skip any of these splash screens by pushing a button. Each splash screen will be rendered long enough so that the information they show can be read comfortably. After this time the next splash screen will be shown. When all of these splash screens have been displayed the game will then show the Main Menu.
@@ -51,7 +52,7 @@ Game Screen
 •	Main menu
 
 
-
+https://cdn2-www.mandatory.com/assets/uploads/2014/09/Tetris-NES.jpg
  
 
 

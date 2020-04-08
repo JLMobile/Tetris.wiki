@@ -1,7 +1,6 @@
 •	Game Flow 
 A finite state machine showing the general flow of how the program is navigated and progresses is as follows:
 
-https://github.com/JLMobile/QuickSnap/blob/master/Resources/images/game%20flow.PNG
 
 
 

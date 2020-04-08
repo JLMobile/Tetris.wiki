@@ -2,7 +2,7 @@
 
 While *Tetris Battle* is a version of Tetris where there are 2 players compete each other at the same time. The player with more lines cleared within a specific time wins the game. 
 
-Our target platform....
+Tetris's target platform included Electronika 60, IBM PC, MS-DOS etc... Our *Tetris Battle* main target is on Facebook as Facebook has a lot of users so our game can be advertised easily.
 
 The visual style of *Tetris Battle* is presented in a 2D display. As for the colour scheme we are using eyes-catching colours to enhance the gaming experience.
 

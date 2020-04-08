@@ -4,14 +4,14 @@ A finite state machine showing the general flow of how the game is navigated and
 
 Game Screens:
 
-•Splash Screens
+****•**Splash Screen******
 ![](https://i.imgur.com/3sj8xA1.jpg)
 
 •Main Menu & High Scores Menu
 ![](https://i.imgur.com/poBoZYD.jpg)
 
 •Gameplay
-![](https://i.imgur.com/wQaCuwl.jpg
+![](https://i.imgur.com/wQaCuwl.jpg)
 
 •In Game Pause Menu
 ![](https://i.imgur.com/nvnKU79.jpg)

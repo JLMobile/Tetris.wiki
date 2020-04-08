@@ -1,8 +1,8 @@
 •	Game Flow 
 A finite state machine showing the general flow of how the program is navigated and progresses is as follows:
 
+https://github.com/JLMobile/QuickSnap/blob/master/Resources/images/game%20flow.PNG
 
-[url=https://ibb.co/7Cw3mDH][img]https://i.ibb.co/wg9nmqT/game-flow.png[/img][/url]
 
 
 
@@ -51,7 +51,7 @@ The options menu provides the user with a set of options for altering gameplay. 
 Game Screen
 •	Main menu
 
-https://ibb.co/qn9nNmv
+
 
  
 
@@ -65,20 +65,20 @@ https://ibb.co/qn9nNmv
 
 •	Options
 
- https://ibb.co/RYGbFjR
+
 
 •	In-game
-https://ibb.co/ZH91TpF
+
  
 
 
 
 
 •	High score
-https://ibb.co/C5X7pW0
+
  
 •	Closing credits
-https://ibb.co/N2xhhyF
+
  
 
 

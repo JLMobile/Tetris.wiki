@@ -10,7 +10,7 @@
 * Dropdown menu
 Menu sprites should preferably be in vector format.
 
-##Fonts
+## Fonts
 * One font for in-game text
 # SFX
 ## Music tracks

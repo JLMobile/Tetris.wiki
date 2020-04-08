@@ -1,4 +1,4 @@
-**#•Game Flow**
+# **•Game Flow**
 A finite state machine showing the general flow of how the game is navigated and progresses is as follows:
 ![](https://i.imgur.com/yrUW1gg.jpg)
 

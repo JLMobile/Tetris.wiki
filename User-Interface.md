@@ -1,3 +1,21 @@
+Splash Screens:
+When the program initially boots up the user is brought to a series of splash screens. These splash screens are used to inform the player of the metadata about the game. The splash screen also informs the user of any health hazards or dangers about playing the game. The splash screens for the displays may or may not be a single screen. An appropriate number of plash screens will be used to display all information. An appropriate number is the number needed to create a pleasing visual effect while conveying the information.When all of these splash screens have been displayed the game will then show the Main Menu.
+
+Main Menu and High Score Screen
+The Main Menu provides the user with the ability to navigate to the Game Play Mode Menu, High Scores Menu, Option Menu, or exit the program. The Main Menu should list all of its navigation choices. These navigation choices should be displayed as text and readily navigated via use of the keyboard. The user should be able to highlight a particular navigation choice, by the use of arrows or a joystick, and then navigate to it by pressing a button. The button to initiate the navigation should be convenient and intuitive to the user. The user should be able to transition between the navigation choices using a convenient and intuitive button. The navigation choices should overlay a visually appealing graphical background.
+
+The High Score Menu provides the user with the ability to navigate to all of the high-score lists for each game mode. The user should be able to navigate back to the Main Menu by pressing a button that is convenient and intuitive to the user.
+
+
+
+
+
+
+
+
+
+
+
 Tetris can be broken down into four-game mechanics:
 
 ![](https://vignette.wikia.nocookie.net/tetrisconcept/images/c/ca/Tetromino_image.png/revision/latest?cb=20090706171943)

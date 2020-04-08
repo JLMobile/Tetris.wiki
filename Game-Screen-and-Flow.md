@@ -1,7 +1,6 @@
 •	Game Flow 
 A finite state machine showing the general flow of how the program is navigated and progresses is as follows:
-
-![flow][](https://i.ibb.co/12hVFbp/Whats-App-Image-2020-04-08-at-2-20-00-PM.jpg)
+![](https://i.ibb.co/12hVFbp/Whats-App-Image-2020-04-08-at-2-20-00-PM.jpg)
 
 
 

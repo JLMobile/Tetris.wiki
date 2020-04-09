@@ -18,21 +18,19 @@ In this menu, the player has the ability to change many options as they may plea
 ## **How To Play Menu:**
 This menu contains the tutorial on how to play the game effectively and get the highest score possible. The menu is very intuitive and interactive and has all the instructions on playing the game properly without feeling lost. 
 
-
-
 ## **Gameplay:**
 
 Tetris can be broken down into four-game mechanics:
 
 ![](https://vignette.wikia.nocookie.net/tetrisconcept/images/c/ca/Tetromino_image.png/revision/latest?cb=20090706171943)
 
-**1.Rotation system: **
+**1.Rotation system:**
 Where the tetrominoes spawn, in what position they spawn, how they rotate, and their wall kick (their position when you try to rotate on the edge).
 
 ![rotation pic](https://vignette.wikia.nocookie.net/tetrisconcept/images/0/07/NESTetris-pieces.png/revision/latest?cb=20061118190922)
 
 
-**2.Randomizers: **
+**2.Randomizers:**
 The order/sequence in which the tetromino types spawn.
 
 Random Generator generates a sequence of all seven one-sided tetrominoes (I, J, L, O, S, T, Z) permuted randomly, as if they were drawn from a bag. Then it deals all seven tetrominoes to the piece sequence before generating another bag.
@@ -42,12 +40,12 @@ The points you get for line clears, including back-to-back lines, combos, T-spin
 
 ![scoring system](https://i.ibb.co/HH88VsH/scoring.jpg)
 
-**4.Mobility: **
+**4.Mobility:**
 The player’s ability to manipulate the tetrominoes, including rotating, dropping, etc.
 
 ![](https://vignette.wikia.nocookie.net/tetrisconcept/images/5/58/TGM_Legend_DAS_1.gif/revision/latest?cb=20120331122902) 
    ![mobility](https://vignette.wikia.nocookie.net/tetrisconcept/images/6/63/TGM_Legend_DAS_2.gif/revision/latest?cb=20120331122956)     ![](https://vignette.wikia.nocookie.net/tetrisconcept/images/9/9f/TGM_Legend_TLS.gif/revision/latest?cb=20170103052717)
 
-
-
-[song](https://upload.wikimedia.org/wikipedia/commons/e/e8/Korobeiniki.ogg)
+**5.Background Song:**
+This is one of the most iconic features of the game which is basically what makes it Tetris. People recognize the game without even looking at it merely from hearing the iconic song from afar.
+[Tetris Song](https://upload.wikimedia.org/wikipedia/commons/e/e8/Korobeiniki.ogg)

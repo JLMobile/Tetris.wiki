@@ -41,8 +41,7 @@ The points you get for line clears, including back-to-back lines, combos, T-spin
 The player’s ability to manipulate the tetrominoes, including rotating, dropping, etc.
 
 ![](https://vignette.wikia.nocookie.net/tetrisconcept/images/5/58/TGM_Legend_DAS_1.gif/revision/latest?cb=20120331122902) 
-![mobility](https://vignette.wikia.nocookie.net/tetrisconcept/images/6/63/TGM_Legend_DAS_2.gif/revision/latest?cb=20120331122956)     
-![](https://vignette.wikia.nocookie.net/tetrisconcept/images/9/9f/TGM_Legend_TLS.gif/revision/latest?cb=20170103052717)
+![mobility](https://vignette.wikia.nocookie.net/tetrisconcept/images/6/63/TGM_Legend_DAS_2.gif/revision/latest?cb=20120331122956) ![](https://vignette.wikia.nocookie.net/tetrisconcept/images/9/9f/TGM_Legend_TLS.gif/revision/latest?cb=20170103052717)
 
 ### **5.Background Song:**
 This is one of the most iconic features of the game which is basically what makes it Tetris. People recognize the game without even looking at it merely from hearing the iconic song from afar.

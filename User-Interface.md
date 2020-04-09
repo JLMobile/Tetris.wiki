@@ -1,20 +1,26 @@
-Splash Screens:
-When the program initially boots up the user is brought to a series of splash screens. These splash screens are used to inform the player of the metadata about the game. The splash screen also informs the user of any health hazards or dangers about playing the game. The splash screens for the displays may or may not be a single screen. An appropriate number of plash screens will be used to display all information. An appropriate number is the number needed to create a pleasing visual effect while conveying the information.When all of these splash screens have been displayed the game will then show the Main Menu.
+# **User Interface**
 
-Main Menu and High Score Screen
-The Main Menu provides the user with the ability to navigate to the Game Play Mode Menu, High Scores Menu, Option Menu, or exit the program. The Main Menu should list all of its navigation choices. These navigation choices should be displayed as text and readily navigated via use of the keyboard. The user should be able to highlight a particular navigation choice, by the use of arrows or a joystick, and then navigate to it by pressing a button. The button to initiate the navigation should be convenient and intuitive to the user. The user should be able to transition between the navigation choices using a convenient and intuitive button. The navigation choices should overlay a visually appealing graphical background.
+## **Splash Screens:**
+When the program initially boots up the user is brought to a series of splash screens. These splash screens are used to inform the player of the metadata about the game. The splash screen also informs the user of any health hazards or dangers about playing the game.
 
-The High Score Menu provides the user with the ability to navigate to all of the high-score lists for each game mode. The user should be able to navigate back to the Main Menu by pressing a button that is convenient and intuitive to the user.
+## **Main Menu and High Score Screen**
+The Main Menu provides the user with the ability to navigate to the Game Play Mode Menu, High Scores Menu, Option Menu, or exit the program. The Main Menu should list all of its navigation choices. These navigation choices should be displayed as text and readily navigated via use of the keyboard. This menu also contains the High Score list which provides the user with the top 5 high scores set by players.
+
+## **In Game Pause Menu:**
+The player during the in game pause menu can see "RESUME", "OPTIONS", "HOW TO PLAY" and "QUIT". This gives the player the option to tweak the settings or get familiar with the game if he skipped the "How to Play" section in the main menu. The player can also quit the game and return to the main screen from these options.
+
+## **Game Over Menu:**
+Once the player loses and is unable to continue, there will be a game over screen which will show the players score and also show if its a high score or just a normal score. This screen also allows the player to enter their initials to be show in the high score screen.
+
+## **Options Menu:**
+In this menu, the player has the ability to change many options as they may please. Mainly, they can change the controls according to their liking and comfort. They can also make changes to the sound and volume. Lastly, they can reset the high scores or reset the options.
+
+## **How To Play Menu:**
+This menu contains the tutorial on how to play the game effectively and get the highest score possible. The menu is very intuitive and interactive and has all the instructions on playing the game properly without feeling lost. 
 
 
 
-
-
-
-
-
-
-
+## **Gameplay:**
 
 Tetris can be broken down into four-game mechanics:
 
